@@ -1,0 +1,5 @@
+{
+  "name": "AI Disaster Response Dashboard",
+  "description": "A dashboard for disaster response teams in rural India, featuring AI-powered severity prioritization of citizen reports and real-time resource tracking.",
+  "requestFramePermissions": []
+}
